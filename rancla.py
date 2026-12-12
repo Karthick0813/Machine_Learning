@@ -1,6 +1,5 @@
 import pandas as pd
 data=pd.read_csv('penguins_size.csv')
-print(data.head())
 data.dropna(inplace=True)
 #print(data.isnull().sum())
 sex=pd.get_dummies(data['sex'],drop_first=True)
